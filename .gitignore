@@ -1,0 +1,7 @@
+.vs/
+obj/
+dll/
+bin/*
+!bin/data/
+*.user
+*.aps
